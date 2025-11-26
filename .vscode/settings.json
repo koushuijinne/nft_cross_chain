@@ -1,0 +1,16 @@
+{
+  // 工作区色彩定制：豆沙绿背景（可修改 hex 值）
+  "workbench.colorCustomizations": {
+    "editor.background": "#C7EDCC",
+    "sideBar.background": "#C7EDCC",
+    "activityBar.background": "#C7EDCC",
+    "titleBar.activeBackground": "#C7EDCC",
+    "titleBar.inactiveBackground": "#77a67a",
+    "statusBar.background": "#C7EDCC",
+    "statusBar.noFolderBackground": "#C7EDCC",
+    "panel.background": "#C7EDCC",
+    "tab.activeBackground": "#C7EDCC",
+    "tab.inactiveBackground": "#6ea073",
+    "editorGroupHeader.tabsBackground": "#C7EDCC"
+  }
+}
